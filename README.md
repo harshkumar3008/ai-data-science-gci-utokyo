@@ -114,12 +114,6 @@ ai-data-science-gci-utokyo/
 | 12 | Time Series Analysis | Temporal modeling foundations and a retail inventory demand forecasting project. |
 | 13 | Cheat Sheets | Reserved directory for concise, lecture-wise revision notes and reference sheets. |
 
-## Local Reference Notes
-
-- Open `.ipynb` files in Jupyter Notebook, JupyterLab, or Visual Studio Code using a Python 3 environment.
-- Keep `00. data/` subdirectories intact inside `06. Exercise Regression/` and `07. Exercise Classification/` so relative paths continue to work.
-- Add sequential revision PDFs directly under `13. Cheat Sheets/` as they are compiled.
-
 ## Maintainer
 
 Harsh Kumar
@@ -128,4 +122,4 @@ Harsh Kumar
 
 ## License
 
-Distributed under the MIT License (see LICENSE). Original lecture materials remain the property of their respective authors and institutions.
+Distributed under the MIT License.
