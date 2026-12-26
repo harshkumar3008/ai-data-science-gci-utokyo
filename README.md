@@ -93,3 +93,39 @@ ai-data-science-gci-utokyo/
 │   └── .gitkeep
 ├── LICENSE
 └── README.md
+```
+
+## Module Index
+
+| Module | Topic | Contents |
+| :--- | :--- | :--- |
+| 00 | Preparatory Materials | Introductory PDFs covering data science, Python, statistics, and machine learning, plus leveled regression and classification exercises with CSV datasets. |
+| 01 | Pre-Lecture Python | Pre-lecture slides, guided Python notebook, and supplementary code examples. |
+| 02 | Introduction to Data Science | Foundational overview of the data science workflow and problem formulation. |
+| 03 | Manipulating Data Using Numpy | Array computation slides, walkthrough notebook, and worked practice problems. |
+| 04 | Cleaning Data Using Pandas | DataFrame manipulation, missing-value handling, and practice exercises. |
+| 05 | Visualizing Data Using Matplotlib & Seaborn | Statistical plotting and exploratory visualization materials with solved exercises. |
+| 06 | Supervised Learning | Core regression and classification algorithms, performance tuning notebook, and practice sets. |
+| 07 | Model Evaluation | Validation strategies, evaluation metrics, and practical assessment notebook. |
+| 08 | Feature Engineering | Feature construction, selection, ensemble learning methods, and practice problems. |
+| 09 | Marketing and Data Science | Consumer analysis, CRM modeling, recommendation systems, campaign evaluation, and hotel booking analysis. |
+| 10 | SQL and Database | Relational database concepts, SQL query notebooks, and reference solutions. |
+| 11 | Unsupervised Learning | Clustering and dimensionality reduction slides, notebook, and reference solutions. |
+| 12 | Time Series Analysis | Temporal modeling foundations and a retail inventory demand forecasting project. |
+| 13 | Cheat Sheets | Reserved directory for concise, lecture-wise revision notes and reference sheets. |
+
+## Local Reference Notes
+
+- Open `.ipynb` files in Jupyter Notebook, JupyterLab, or Visual Studio Code using a Python 3 environment.
+- Keep `00. data/` subdirectories intact inside `06. Exercise Regression/` and `07. Exercise Classification/` so relative paths continue to work.
+- Add sequential revision PDFs directly under `13. Cheat Sheets/` as they are compiled.
+
+## Maintainer
+
+Harsh Kumar
+- GitHub: https://github.com/harshkumar3008
+- Cohort: GCI World 2026 AI and Data Science, Matsuo-Labasaba Laboratory, University of Tokyo
+
+## License
+
+Distributed under the MIT License (see LICENSE). Original lecture materials remain the property of their respective authors and institutions.
